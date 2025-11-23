@@ -1,0 +1,5 @@
+{
+  "name": "InsuranceRisk AI",
+  "description": "A data science dashboard for insurance purchase prediction, featuring interactive ML models, data visualization, and Gemini-powered insights.",
+  "requestFramePermissions": []
+}
